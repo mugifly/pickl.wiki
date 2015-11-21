@@ -1,4 +1,5 @@
 # pickl.json
+pickl.json is a manifest file of a plugin.
 
 ## permissions
 * systemStorage - Allows to access to System Storage (KVS) from the plugin.
